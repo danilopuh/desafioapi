@@ -1,0 +1,334 @@
+{
+    "quantidade": 47,
+    "usuarios": [
+        {
+            "nome": "Maria Cecília Vieira",
+            "email": "mariavalentina.madeira@hotmail.com",
+            "password": "slegi5n1bbr5tqaqfkr",
+            "administrador": "false",
+            "_id": "2p1sf6zwZ2LuR46t"
+        },
+        {
+            "nome": "Dr. Ana Lívia de Lins",
+            "email": "daviluiz.roriz@gmail.com",
+            "password": "uhwtjn08fdb",
+            "administrador": "false",
+            "_id": "SMvoIwi2Curepph8"
+        },
+        {
+            "nome": "Srta. Yasmin da Mata",
+            "email": "thiago.crespo@hotmail.com",
+            "password": "jxs4pwssnw4rl56q",
+            "administrador": "false",
+            "_id": "0RVmogZEd9KxhPHt"
+        },
+        {
+            "nome": "Dra. Mathias Pedroso",
+            "email": "kleber.duarte@hotmail.com",
+            "password": "zs23jb1qs3p",
+            "administrador": "false",
+            "_id": "UkfTcoZVDwBQBsoK"
+        },
+        {
+            "nome": "mali",
+            "email": "user_1795916185_7641@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "G71GIX6KwID9LcTx"
+        },
+        {
+            "nome": "baobao",
+            "email": "user_1795916183_7689@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "hYwGbxxJJLDrcOhW"
+        },
+        {
+            "nome": "mali",
+            "email": "user_1795916181_5991@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0aVYwjd0lucKsyir"
+        },
+        {
+            "nome": "baobao",
+            "email": "user_1795916179_7123@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "DvM5cTAsELqC5yWg"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano11@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "jxq9brRUlp3K8SvQ"
+        },
+        {
+            "nome": "kaixinzi",
+            "email": "user_1795916159_7606@qa.com.br",
+            "password": "teste",
+            "administrador": "false",
+            "_id": "nla8UOV5Ag8hbpez"
+        },
+        {
+            "nome": "leonardo",
+            "email": "leonardo@gmail.com",
+            "password": "123456",
+            "administrador": "false",
+            "_id": "xnOSIZAiIpI85Pmm"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893814714-sic11e97pt@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "Ish7gpKfhb3uHiyF"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893693232-3ybl5b7zgpr@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "siTXPf521CVz4XiI"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893668136-x488srrwhr@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "WNa03l6uSnj0XL4D"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893629793-0y4me7lya359@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "vXNPGsUwgJ763Lzn"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893578838-sgv2hzhqvia@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "9Ry9Wy2dQoCwTXdq"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893543386-2xwe9wrkvah@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "RvlnWLaIgLknql5V"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893519369-5ei0ke9op9f@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0LHlfyIIfp6deU1Q"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893451274-xzpb9nd2vo@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "qkVTkxX7onH3Anr6"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893429372-891mpeftls3@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "ricPeO4NNf0BofKj"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893406585-kxe1tnc39x@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "LavfbfWWeE3rL6KC"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893380506-oay10j7c7pn@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "TbVnGGHRv78gGhJC"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893374061-fnt3o5msrro@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "a9YBAjhTw9J1tfvU"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893358505-kc5ee7l4jom@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "eBtm3WWEJPezNJCy"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893339915-oy9p558i8c@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "Eu9ItdjrWBtG0Ixh"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795893313569-svd6lapma7@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "iW8CZoacZqZ3vCDd"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892775070-ey7c0qsk0vg@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "S6fuGwAGU9RLRMtY"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892758355-wj7pgsic7r@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "MZiCXF0EKaUosYni"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892695201-gd0n1um0zje@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "GxDYa2FWvMrlA0w9"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892665107-j0jmi9lc83@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "WTTUXXKSWYqo8f5r"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892649891-d7rt8mvuhw@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "hogW8KU3Z1M4etRW"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892609384-hvp15p72fno@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "70EhA18wb8piw51a"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892604749-xmmwzdr2kkf@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "Z3EEGpTfXuYoUbWJ"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892592800-l83z3xb0pg@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "YVdZjBdKmlWP2ceE"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892583748-lmy8xk5d6h@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "FLblmieKRCpETnPr"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892546576-hbp6gp8s0h@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "zmUacsqpFpyYyp3n"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892542178-8twv77rg9pt@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0jco9M5iXxyZnlW0"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892536725-79kkj9wvaa7@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "XiPLELQ4jCe0rUi6"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892193184-som5754i5sm@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "j6k0SLZXw5wbvu3E"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892183169-bmmvr8e3sum@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "ZI3wsEiDUbmc3bOb"
+        },
+        {
+            "nome": "Automação Cypress Udemy",
+            "email": "teste-1795892156796-da6kme1q5n7@exemple.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "fAekeYNBQPyxzcQa"
+        },
+        {
+            "nome": "Claris Kuvalis",
+            "email": "bryce.upton@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "woVKejitmR6EJG3u"
+        },
+        {
+            "nome": "Mrs. Jefferson Adams",
+            "email": "markus.gibson@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "u2mG2bZtqbumFa2r"
+        },
+        {
+            "nome": "Mathew Stroman",
+            "email": "jack.gottlieb@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "pZKj2S6FQf7po1Jc"
+        },
+        {
+            "nome": "QA Test User",
+            "email": "qa.postman.20261128.01@example.com",
+            "password": "Test123456!",
+            "administrador": "false",
+            "_id": "4BUqhDF9V2REsqI9"
+        },
+        {
+            "nome": "nome cliente",
+            "email": "email@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "Y3ZsSsBIPjTZ9bWt"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
