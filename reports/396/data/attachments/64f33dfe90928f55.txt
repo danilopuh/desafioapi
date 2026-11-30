@@ -1,0 +1,26 @@
+{
+    "quantidade": 3,
+    "usuarios": [
+        {
+            "nome": "Dra. Janaína Meireles",
+            "email": "patricia.sales@yahoo.com",
+            "password": "lk9xrphf",
+            "administrador": "false",
+            "_id": "e4loEvyUm2HauQbL"
+        },
+        {
+            "nome": "Helena Ordonhes Jr.",
+            "email": "hugo.dacruz@bol.com.br",
+            "password": "8276mqq43cl89emd",
+            "administrador": "false",
+            "_id": "V7OngWykJyj8cK0a"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
