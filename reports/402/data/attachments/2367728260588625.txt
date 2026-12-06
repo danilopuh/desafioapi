@@ -1,0 +1,19 @@
+{
+    "quantidade": 2,
+    "usuarios": [
+        {
+            "nome": "Júlio Macedo",
+            "email": "joaogabriel.custodio@gmail.com",
+            "password": "jd20wvj9p7l0l",
+            "administrador": "false",
+            "_id": "OQ2qRx8rVSJfxQMK"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}

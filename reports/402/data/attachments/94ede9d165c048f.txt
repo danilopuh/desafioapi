@@ -1,0 +1,26 @@
+{
+    "quantidade": 3,
+    "usuarios": [
+        {
+            "nome": "Vinícius Aroeira",
+            "email": "luiz.damadureira@yahoo.com",
+            "password": "j14jaddt8q",
+            "administrador": "false",
+            "_id": "WH6LZGKDpUQRrQLl"
+        },
+        {
+            "nome": "Marcelo Cardoso",
+            "email": "davilucas.campos@yahoo.com",
+            "password": "pzjjwsjei2hutsqh8b",
+            "administrador": "false",
+            "_id": "guwH8crWLkAdC04T"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}

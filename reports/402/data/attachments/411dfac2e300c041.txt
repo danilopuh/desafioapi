@@ -1,0 +1,47 @@
+{
+    "quantidade": 6,
+    "usuarios": [
+        {
+            "nome": "Vitor Hugo da Fontoura",
+            "email": "mariacecilia.custodio@yahoo.com",
+            "password": "k0wttpsznnzz0",
+            "administrador": "false",
+            "_id": "03DYpuXRSYeWDQ2M"
+        },
+        {
+            "nome": "Dr. Davi Luca Freitas",
+            "email": "eduarda.junqueira@hotmail.com",
+            "password": "avhse5oolgntsr",
+            "administrador": "false",
+            "_id": "xowaW9pYWosm7rRI"
+        },
+        {
+            "nome": "Sr. Augusto Neves",
+            "email": "caio.daterra@yahoo.com",
+            "password": "uh8aa2tucky",
+            "administrador": "false",
+            "_id": "dzphtN4FnbIUlklx"
+        },
+        {
+            "nome": "João Lucas Farias",
+            "email": "maite.barata@yahoo.com",
+            "password": "7dwys19f46evb",
+            "administrador": "false",
+            "_id": "ges1caBBnNnhGRLP"
+        },
+        {
+            "nome": "Marcelo Cardoso",
+            "email": "davilucas.campos@yahoo.com",
+            "password": "pzjjwsjei2hutsqh8b",
+            "administrador": "false",
+            "_id": "guwH8crWLkAdC04T"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}

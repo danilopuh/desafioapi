@@ -1,0 +1,33 @@
+{
+    "quantidade": 4,
+    "usuarios": [
+        {
+            "nome": "Aline Filgueira",
+            "email": "arthurmiguel.crespo@yahoo.com",
+            "password": "g5e0w9y5i",
+            "administrador": "false",
+            "_id": "UFugjaCoKEiRXk8g"
+        },
+        {
+            "nome": "João Lucas Farias",
+            "email": "maite.barata@yahoo.com",
+            "password": "7dwys19f46evb",
+            "administrador": "false",
+            "_id": "ges1caBBnNnhGRLP"
+        },
+        {
+            "nome": "Marcelo Cardoso",
+            "email": "davilucas.campos@yahoo.com",
+            "password": "pzjjwsjei2hutsqh8b",
+            "administrador": "false",
+            "_id": "guwH8crWLkAdC04T"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}

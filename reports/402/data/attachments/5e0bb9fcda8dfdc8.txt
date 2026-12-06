@@ -1,0 +1,54 @@
+{
+    "quantidade": 7,
+    "usuarios": [
+        {
+            "nome": "Ofélia Soares",
+            "email": "norberto.ribeiro@bol.com.br",
+            "password": "mki6bgxy3",
+            "administrador": "false",
+            "_id": "8BCnM3rHL2n0KE0w"
+        },
+        {
+            "nome": "Maria Flor Caseira",
+            "email": "felix.costa@yahoo.com",
+            "password": "u7o616tn2gaer8iq",
+            "administrador": "false",
+            "_id": "jx4yEY1GHvUcsH7h"
+        },
+        {
+            "nome": "Dr. Davi Luca Freitas",
+            "email": "eduarda.junqueira@hotmail.com",
+            "password": "avhse5oolgntsr",
+            "administrador": "false",
+            "_id": "xowaW9pYWosm7rRI"
+        },
+        {
+            "nome": "Sr. Augusto Neves",
+            "email": "caio.daterra@yahoo.com",
+            "password": "uh8aa2tucky",
+            "administrador": "false",
+            "_id": "dzphtN4FnbIUlklx"
+        },
+        {
+            "nome": "João Lucas Farias",
+            "email": "maite.barata@yahoo.com",
+            "password": "7dwys19f46evb",
+            "administrador": "false",
+            "_id": "ges1caBBnNnhGRLP"
+        },
+        {
+            "nome": "Marcelo Cardoso",
+            "email": "davilucas.campos@yahoo.com",
+            "password": "pzjjwsjei2hutsqh8b",
+            "administrador": "false",
+            "_id": "guwH8crWLkAdC04T"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
