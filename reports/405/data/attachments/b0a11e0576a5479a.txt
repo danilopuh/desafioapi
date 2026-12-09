@@ -1,0 +1,299 @@
+{
+    "quantidade": 42,
+    "usuarios": [
+        {
+            "nome": "João Coutinho",
+            "email": "julio.siqueiro@gmail.com",
+            "password": "dqqvpiw22zgf",
+            "administrador": "false",
+            "_id": "qmYXNsvAhmDVYsIa"
+        },
+        {
+            "nome": "Russ Brown-Lakin",
+            "email": "user.qa.etapqv@qa.com.br",
+            "password": "f_q83IOM12m4GZp",
+            "administrador": "false",
+            "_id": "3qDfDac0iRDT9fbs"
+        },
+        {
+            "nome": "Baylee O'Kon",
+            "email": "user.admin.8fhdvb@qa.com.br",
+            "password": "BHd28qJzbFL8jyO",
+            "administrador": "true",
+            "_id": "lqxK3BMjB56eNbq6"
+        },
+        {
+            "nome": "Houston Durgan",
+            "email": "user.qa.zknfhh@qa.com.br",
+            "password": "XGoak4tmuEMCFWu",
+            "administrador": "false",
+            "_id": "8luUSF7uTv7MfHMG"
+        },
+        {
+            "nome": "Modesto Stamm",
+            "email": "user.admin.gfgpww@qa.com.br",
+            "password": "ykLV2wCvub1my_g",
+            "administrador": "true",
+            "_id": "SZ60boBu64bh5nmB"
+        },
+        {
+            "nome": "Walker Lockman",
+            "email": "user.qa.lveity@qa.com.br",
+            "password": "BLtPWNT6hKEtIv1",
+            "administrador": "false",
+            "_id": "wrycIaU5HbDmOaYl"
+        },
+        {
+            "nome": "Christina Gleason",
+            "email": "user.admin.i0nh4k@qa.com.br",
+            "password": "tzWay7YPKcrm0HC",
+            "administrador": "true",
+            "_id": "qjtPNPqnLey11Thj"
+        },
+        {
+            "nome": "Geraldine Ritchie",
+            "email": "user.qa.etraqb@qa.com.br",
+            "password": "K1Pc0ale86k_clW",
+            "administrador": "false",
+            "_id": "gNvPVdJ05REUcit9"
+        },
+        {
+            "nome": "Duncan Boehm",
+            "email": "user.admin.u6idr4@qa.com.br",
+            "password": "cN_rANdI6afGcWh",
+            "administrador": "true",
+            "_id": "ydLHVXWeKr8d6FDS"
+        },
+        {
+            "nome": "James Hettinger",
+            "email": "user.qa.rkugfn@qa.com.br",
+            "password": "Em1CZutbY7FcIXs",
+            "administrador": "false",
+            "_id": "mfq0NsvsxksQJ5cW"
+        },
+        {
+            "nome": "Marlon Torphy",
+            "email": "user.admin.ahsfrz@qa.com.br",
+            "password": "OzIxz4cKQnnHsEB",
+            "administrador": "true",
+            "_id": "uANzxnSm2CM2zpOs"
+        },
+        {
+            "nome": "Miss Zita Hessel",
+            "email": "user.qa.eexnes@qa.com.br",
+            "password": "7_GmSU7B3kZGFH7",
+            "administrador": "false",
+            "_id": "dTjFUP9B2dr8yMah"
+        },
+        {
+            "nome": "Alden Will",
+            "email": "user.admin.if3kdg@qa.com.br",
+            "password": "3SSZvxmll0QFE57",
+            "administrador": "true",
+            "_id": "i6elovdy1PXldVnf"
+        },
+        {
+            "nome": "Mitchell Bechtelar",
+            "email": "user.qa.ian6dz@qa.com.br",
+            "password": "JRzXuetZ6YEwL15",
+            "administrador": "false",
+            "_id": "yA86fhW1kgmLHsWk"
+        },
+        {
+            "nome": "Tremaine Brown",
+            "email": "user.admin.fcemvs@qa.com.br",
+            "password": "ab7aLtw11obvOMK",
+            "administrador": "true",
+            "_id": "z7wLfExz3jplRjoc"
+        },
+        {
+            "nome": "Anderson Konopelski IV",
+            "email": "user.qa.jd52f4@qa.com.br",
+            "password": "F2_WvI5H_GU9DaS",
+            "administrador": "false",
+            "_id": "xYrHKUKPFL1qLsHP"
+        },
+        {
+            "nome": "Rebecca Cormier",
+            "email": "user.admin.lp6zgr@qa.com.br",
+            "password": "st5FZawO49TGdBt",
+            "administrador": "true",
+            "_id": "acYqIOBgIJun6bG5"
+        },
+        {
+            "nome": "Leora Simonis",
+            "email": "user.qa.irckiw@qa.com.br",
+            "password": "v0yCP1BVtZPpnnN",
+            "administrador": "false",
+            "_id": "0bHQvtBjPACYmai9"
+        },
+        {
+            "nome": "Ms. Delaney Haag",
+            "email": "user.qa.olkby6@qa.com.br",
+            "password": "MSopKQvyVAFH_X4",
+            "administrador": "false",
+            "_id": "iSDzzpHMiGQ88Gwb"
+        },
+        {
+            "nome": "Mr. London Dicki",
+            "email": "user.qa.f9clgv@qa.com.br",
+            "password": "5oKXqa_dWt7zq98",
+            "administrador": "false",
+            "_id": "fn2BfXCC4EXT77Hb"
+        },
+        {
+            "nome": "Miss Verdie Stiedemann",
+            "email": "user.qa.dght8n@qa.com.br",
+            "password": "bg6Buj8xV2B9LhQ",
+            "administrador": "false",
+            "_id": "WqAzPlgjX4G8VCRG"
+        },
+        {
+            "nome": "Domenico Weimann",
+            "email": "user.qa.gpqx43@qa.com.br",
+            "password": "qquO_Z33AATO3fS",
+            "administrador": "false",
+            "_id": "OcIyX99vIhFYctMJ"
+        },
+        {
+            "nome": "Haven Corwin",
+            "email": "user.admin.fdf8il@qa.com.br",
+            "password": "3krSX9d01DHsjPz",
+            "administrador": "true",
+            "_id": "EEBFV03ajd8gPBfC"
+        },
+        {
+            "nome": "Lee Streich Sr.",
+            "email": "user.qa.mnk85a@qa.com.br",
+            "password": "nd6veB8uqWsdGjV",
+            "administrador": "false",
+            "_id": "e07nZfuLwUB5zyqb"
+        },
+        {
+            "nome": "Bernadine Bashirian",
+            "email": "user.admin.32f3j8@qa.com.br",
+            "password": "f1B4BSsTZReUUUx",
+            "administrador": "true",
+            "_id": "oQuz7eJ87TrZFZyf"
+        },
+        {
+            "nome": "Royal VonRueden",
+            "email": "user.qa.3b6tzt@qa.com.br",
+            "password": "OibVIh1ASZkwZK_",
+            "administrador": "false",
+            "_id": "MOawD2xcqJlEuAM1"
+        },
+        {
+            "nome": "Catalina Bayer",
+            "email": "user.admin.gmhkt5@qa.com.br",
+            "password": "utZQ1fvQ88pZseL",
+            "administrador": "true",
+            "_id": "CsvX7DQMGZNxqb9M"
+        },
+        {
+            "nome": "Harmony Schumm I",
+            "email": "user.qa.9rrbiu@qa.com.br",
+            "password": "APBLPqmIt_t4RTl",
+            "administrador": "false",
+            "_id": "4zCuPh4bumfM70Fv"
+        },
+        {
+            "nome": "Dayton Brakus",
+            "email": "user.admin.fht92v@qa.com.br",
+            "password": "Daj3rYwlegauiEF",
+            "administrador": "true",
+            "_id": "eiInI1X0e2GXTZ2z"
+        },
+        {
+            "nome": "Darren Renner-Kunde IV",
+            "email": "user.qa.5t5fit@qa.com.br",
+            "password": "0VYPEMb6yRCxITX",
+            "administrador": "false",
+            "_id": "bEXluuGVA1KDEQdg"
+        },
+        {
+            "nome": "Willard Schmidt",
+            "email": "user.admin.azbdh1@qa.com.br",
+            "password": "AUPy5SLARFJBrqW",
+            "administrador": "true",
+            "_id": "0d6WA8lbT4fxARcN"
+        },
+        {
+            "nome": "Sarah Prosacco",
+            "email": "user.qa.rpdjw7@qa.com.br",
+            "password": "iT_l3LxgcndaV7H",
+            "administrador": "false",
+            "_id": "uQULcO87LWDdKWSr"
+        },
+        {
+            "nome": "Oswald Bradtke",
+            "email": "user.admin.clsbme@qa.com.br",
+            "password": "XXgmMuLV6OSjN7i",
+            "administrador": "true",
+            "_id": "qQs1d6hI7y4Dk8Hk"
+        },
+        {
+            "nome": "Ladarius Reichel",
+            "email": "user.qa.gbxsop@qa.com.br",
+            "password": "bDjYKirv4tSQAkW",
+            "administrador": "false",
+            "_id": "GHgTvHT9XpKXpgHV"
+        },
+        {
+            "nome": "Mr. Leroy Becker",
+            "email": "user.admin.2kxjy0@qa.com.br",
+            "password": "tZcAEBEJ1_xcLDy",
+            "administrador": "true",
+            "_id": "I71iNC2Kj86eD4ye"
+        },
+        {
+            "nome": "Ms. Anais Stark",
+            "email": "user.qa.rqqsx0@qa.com.br",
+            "password": "hj32vb_CFRntwil",
+            "administrador": "false",
+            "_id": "hDKT69OkWDizaaTh"
+        },
+        {
+            "nome": "Lorena Watsica",
+            "email": "user.admin.zkymis@qa.com.br",
+            "password": "VgdOcJJukmByW_U",
+            "administrador": "true",
+            "_id": "yam20Vj9fXxYrYap"
+        },
+        {
+            "nome": "Kendall Rodriguez",
+            "email": "user.qa.vlacod@qa.com.br",
+            "password": "REBG5Mw5LT5KZCg",
+            "administrador": "false",
+            "_id": "BD1CUrgNUW6mhAHB"
+        },
+        {
+            "nome": "Bernadine Swift-Borer",
+            "email": "user.qa.cpj4bx@qa.com.br",
+            "password": "RisxyK9Q2kkZ_tf",
+            "administrador": "false",
+            "_id": "5bI0JTEFcy52yzFr"
+        },
+        {
+            "nome": "Annabelle Bins",
+            "email": "user.qa.yqeey8@qa.com.br",
+            "password": "mqKOCZPZ28zEKej",
+            "administrador": "false",
+            "_id": "SxmhYXcv62Rtn7Z5"
+        },
+        {
+            "nome": "Chloe Kunze",
+            "email": "user.qa.sujpvy@qa.com.br",
+            "password": "7saHCWM7Qy14XBc",
+            "administrador": "false",
+            "_id": "xxR7AB2pes8BnZp4"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
