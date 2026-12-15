@@ -1,0 +1,1300 @@
+{
+    "quantidade": 185,
+    "usuarios": [
+        {
+            "nome": "Ana Luiza Conceição",
+            "email": "breno.conceicao@yahoo.com",
+            "password": "bzmwk339aj",
+            "administrador": "false",
+            "_id": "wRLZCYX0HrhzC1ap"
+        },
+        {
+            "nome": "Emanuel Moraes",
+            "email": "joaoluca.franco@bol.com.br",
+            "password": "2cirqczm8",
+            "administrador": "false",
+            "_id": "9sYqBJ7g3oGghutL"
+        },
+        {
+            "nome": "Yasmin da Fonseca",
+            "email": "davimiguel.soares@yahoo.com",
+            "password": "r3mscctj6ya09ylcmb",
+            "administrador": "false",
+            "_id": "tax0cCk2cMpicEWL"
+        },
+        {
+            "nome": "Dr. Miguel Garcês",
+            "email": "djalma.deassuncao@live.com",
+            "password": "9aj62bty9hq6u7pe",
+            "administrador": "false",
+            "_id": "jiFWoeKeKOt3zkvL"
+        },
+        {
+            "nome": "Ana Luiza da Fontoura",
+            "email": "melissa.oliveira@yahoo.com",
+            "password": "nbcbwvvjd6yv6hr67q",
+            "administrador": "false",
+            "_id": "RylVVhh6WvrB44TU"
+        },
+        {
+            "nome": "ErickCardosoticudo",
+            "email": "erickcardosoqa@gmail.com",
+            "password": "1234",
+            "administrador": "true",
+            "_id": "6TOapK9BaN6A6fGK"
+        },
+        {
+            "nome": "Wender",
+            "email": "wenderrferreira89@gmail.com",
+            "password": "1234",
+            "administrador": "true",
+            "_id": "08xuKCrQ1QaMGoSG"
+        },
+        {
+            "nome": "Sara Vasques",
+            "email": "daviluca.silveira@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "PZ5F0Q8H0mLzyYuc"
+        },
+        {
+            "nome": "Srta. Bárbara Fogaça",
+            "email": "antonio.santos@bol.com.br",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "P8Iu4nCiwuB3u86G"
+        },
+        {
+            "nome": "Sr. Pietra Castro",
+            "email": "marcela.morais@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "58UqWiEIoSSJ1p0D"
+        },
+        {
+            "nome": "João Lucas Filgueira",
+            "email": "luana.dafronteira@bol.com.br",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "monci9kbKXtGGcOJ"
+        },
+        {
+            "nome": "Srta. Giulia Bonfim",
+            "email": "margarida.macedo@yahoo.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "fbuWdkqme7Ipw041"
+        },
+        {
+            "nome": "Heitor Macieira",
+            "email": "enzo.barreira@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "qCrstLXf9WTOCxBK"
+        },
+        {
+            "nome": "Marcela Farias",
+            "email": "lais.gomes@bol.com.br",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "vhE7AwFGosFC4o9Y"
+        },
+        {
+            "nome": "Sra. Miguel Roseira",
+            "email": "clara.dasilveira@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "M7cjkIvN1R1cRjYH"
+        },
+        {
+            "nome": "Fulado da Silva",
+            "email": "bodm@emailteste.com",
+            "password": "1234",
+            "administrador": "true",
+            "_id": "1F5WQyfHNlurav3t"
+        },
+        {
+            "nome": "Maria Gabeira",
+            "email": "cesar.palmeira@hotmail.com",
+            "password": "Test@12345",
+            "administrador": "true",
+            "_id": "yHJzvQyZfXVa3fYC"
+        },
+        {
+            "nome": "Washington Espinheira",
+            "email": "sophia.esteves@live.com",
+            "password": "Test@12345",
+            "administrador": "true",
+            "_id": "faM0jpv5JNYyBt5e"
+        },
+        {
+            "nome": "Carla Brum",
+            "email": "pedrohenrique.dequadros@yahoo.com",
+            "password": "Test@12345",
+            "administrador": "true",
+            "_id": "BD14Mh7AHbQUEhCj"
+        },
+        {
+            "nome": "LucasTeste",
+            "email": "lucasteste@gmail.com.br",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "v70DULbzyHjyWlnA"
+        },
+        {
+            "nome": "Lucas Oliveira Franco",
+            "email": "teste123@gmail.com",
+            "password": "Vacaatolada457!",
+            "administrador": "false",
+            "_id": "0pGnZaAqAix4RdAS"
+        },
+        {
+            "nome": "eduarda",
+            "email": "dudamariahelena12@gmail.com",
+            "password": "Aurelio2008",
+            "administrador": "false",
+            "_id": "ch7zCVcPwG0NXCik"
+        },
+        {
+            "nome": "Rafael Pires Da Silva",
+            "email": "Rafael@qa.com.br",
+            "password": "1234",
+            "administrador": "true",
+            "_id": "DAsqmnDIn8VqO4jb"
+        },
+        {
+            "nome": "Тайный Покупатель",
+            "email": "spy_1797284295412@qa.com",
+            "password": "secret123",
+            "administrador": "true",
+            "_id": "im2HYl3bFvkyXF9r"
+        },
+        {
+            "nome": "Тайный Покупатель",
+            "email": "spy_1797283852256@qa.com",
+            "password": "secret123",
+            "administrador": "true",
+            "_id": "6JVlp2UBa1NzJipG"
+        },
+        {
+            "nome": "Тайный Покупатель",
+            "email": "spy_1797283017295@qa.com",
+            "password": "secret123",
+            "administrador": "true",
+            "_id": "9cYbepPzxZdYytn4"
+        },
+        {
+            "nome": "Тайный Покупатель",
+            "email": "spy_1797282566893@qa.com",
+            "password": "secret123",
+            "administrador": "true",
+            "_id": "JkelTTWauUAfNxH5"
+        },
+        {
+            "nome": "Fulano",
+            "email": "test@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "A0oXwVReWT0VuUlc"
+        },
+        {
+            "nome": "Тайный Покупатель",
+            "email": "spy_НОМЕР@qa.com",
+            "password": "secret123",
+            "administrador": "true",
+            "_id": "vTx8AYLsSswdLS6Y"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano.1797280639808@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "jcQ0GGnXYgUueU0e"
+        },
+        {
+            "nome": "rosa maria",
+            "email": "rosamaria@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "MeNZHFsAgAWVjY7Y"
+        },
+        {
+            "nome": "Medicare QA Admin",
+            "email": "medicare.qa.admin@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "4RST0g1lEu9Bfewi"
+        },
+        {
+            "nome": "Admin UI ae4e09bf",
+            "email": "admin.ae4e09bf@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "MZFXTtTYUQUUTA3w"
+        },
+        {
+            "nome": "Admin UI aac8faea",
+            "email": "admin.aac8faea@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ySmol960zd9CHoRm"
+        },
+        {
+            "nome": "Admin UI 8481ef02",
+            "email": "admin.8481ef02@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "38z8hgm3pRKMVUYG"
+        },
+        {
+            "nome": "Admin UI b1bdf904",
+            "email": "admin.b1bdf904@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ZmexsCC2LfNdW9B2"
+        },
+        {
+            "nome": "Admin UI c6cd5994",
+            "email": "admin.c6cd5994@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "Oc22PeNIzar58UC3"
+        },
+        {
+            "nome": "Admin UI e1807c54",
+            "email": "admin.e1807c54@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "KxNp7eeGAHgnQcr2"
+        },
+        {
+            "nome": "Admin UI a17ba2f0",
+            "email": "admin.a17ba2f0@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "r73w0KK4eGNUWkLs"
+        },
+        {
+            "nome": "Admin UI 463ccbf9",
+            "email": "admin.463ccbf9@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "Y6HvBRc63vfUzauq"
+        },
+        {
+            "nome": "Admin UI 429b2bb5",
+            "email": "admin.429b2bb5@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "UHqqS8C3GIoGOW9C"
+        },
+        {
+            "nome": "Admin UI b5e83359",
+            "email": "admin.b5e83359@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "Z1FpogsUBWxkmSvY"
+        },
+        {
+            "nome": "Admin UI 8fe807c4",
+            "email": "admin.8fe807c4@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "TZFTaqQnKMfSIHAh"
+        },
+        {
+            "nome": "Admin UI 4b2c0d2c",
+            "email": "admin.4b2c0d2c@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "PehXo9O5C547MwwX"
+        },
+        {
+            "nome": "Admin Setup ae30ed4f",
+            "email": "setup.ae30ed4f@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ABL9sxkItIbQNoLd"
+        },
+        {
+            "nome": "Admin UI 62221db9",
+            "email": "admin.62221db9@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "V0QiPK3FC8iXWNwP"
+        },
+        {
+            "nome": "Admin UI 9bc478da",
+            "email": "admin.9bc478da@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "496rCuuKnbjufFwu"
+        },
+        {
+            "nome": "Admin UI e1966c41",
+            "email": "admin.e1966c41@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "DoXH8ciVAma0OUWr"
+        },
+        {
+            "nome": "Admin UI ba5423b8",
+            "email": "admin.ba5423b8@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "PqAcWAm6Sagyo3NC"
+        },
+        {
+            "nome": "Admin UI 4743d3de",
+            "email": "admin.4743d3de@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "iQdMwLK9voYbPhVY"
+        },
+        {
+            "nome": "Admin UI c4f33bd3",
+            "email": "admin.c4f33bd3@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "RMPqRwwZAOdmygkL"
+        },
+        {
+            "nome": "Admin UI 85f1de4d",
+            "email": "admin.85f1de4d@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "86wXcBQCnymmiahf"
+        },
+        {
+            "nome": "Admin UI ac4a40fb",
+            "email": "admin.ac4a40fb@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ChbZrM0IXhqaf6Wi"
+        },
+        {
+            "nome": "Admin UI 651ee137",
+            "email": "admin.651ee137@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "3f2CBdUbC5g1Y5H5"
+        },
+        {
+            "nome": "Admin UI 0e6efa31",
+            "email": "admin.0e6efa31@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "rgOvBWWRoPdcV85L"
+        },
+        {
+            "nome": "Admin UI d8626b38",
+            "email": "admin.d8626b38@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "dbfoVIWnNQgShZEX"
+        },
+        {
+            "nome": "Admin UI 59c6d0df",
+            "email": "admin.59c6d0df@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "UJG3MqwJOGIAFQQP"
+        },
+        {
+            "nome": "Admin UI 0a6afaa0",
+            "email": "admin.0a6afaa0@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ojReb7Z4DTzrlRNL"
+        },
+        {
+            "nome": "Admin UI ffd16782",
+            "email": "admin.ffd16782@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "MvIsI96YylZiPIT5"
+        },
+        {
+            "nome": "Admin UI a6a00bff",
+            "email": "admin.a6a00bff@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "nDmpqgJbYYnUEB0d"
+        },
+        {
+            "nome": "Admin UI d51e023d",
+            "email": "admin.d51e023d@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "iGR3TKKQOBAhABNH"
+        },
+        {
+            "nome": "Admin Setup 24484f11",
+            "email": "setup.24484f11@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "6eaxgR7BKXculN0m"
+        },
+        {
+            "nome": "Admin UI fac7e665",
+            "email": "admin.fac7e665@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "gThwaxrJVc7K8EvZ"
+        },
+        {
+            "nome": "Admin UI bcb7b1c1",
+            "email": "admin.bcb7b1c1@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "wTn0VoWJj6eZM5O7"
+        },
+        {
+            "nome": "Admin UI 19bee3a3",
+            "email": "admin.19bee3a3@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "es7MQDK0rQdW2JNv"
+        },
+        {
+            "nome": "Admin UI c9937b32",
+            "email": "admin.c9937b32@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "93ucR3WpyCb7FxxW"
+        },
+        {
+            "nome": "Admin UI 03db9b87",
+            "email": "admin.03db9b87@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "wSegnia6e1MYRLXX"
+        },
+        {
+            "nome": "Admin UI fbdb0a4f",
+            "email": "admin.fbdb0a4f@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "jiMpaDGlAYtMNkmU"
+        },
+        {
+            "nome": "Admin UI c3a11f18",
+            "email": "admin.c3a11f18@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "mI2Eziuv4HsCCVYY"
+        },
+        {
+            "nome": "Admin UI fa515f81",
+            "email": "admin.fa515f81@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "womOf3LD7rCXsOIQ"
+        },
+        {
+            "nome": "Admin UI cbf613d4",
+            "email": "admin.cbf613d4@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "jPqEsaRLssIzWKYl"
+        },
+        {
+            "nome": "Admin UI 2d723413",
+            "email": "admin.2d723413@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "eZyAY8NnNeT0fiNW"
+        },
+        {
+            "nome": "Admin UI 30553b29",
+            "email": "admin.30553b29@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "AtTgF62L8aia3elM"
+        },
+        {
+            "nome": "Admin UI cf1779a5",
+            "email": "admin.cf1779a5@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "n1H1wrD4I77yVUwx"
+        },
+        {
+            "nome": "Admin UI 51398c55",
+            "email": "admin.51398c55@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "jbpGRNFtnuS66FjZ"
+        },
+        {
+            "nome": "Admin UI 339904b4",
+            "email": "admin.339904b4@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "gRIO0wiiXoToC3sM"
+        },
+        {
+            "nome": "Admin UI 485a857d",
+            "email": "admin.485a857d@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "mSQ3MQ672R1tj0zp"
+        },
+        {
+            "nome": "Admin UI d2d1060b",
+            "email": "admin.d2d1060b@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "afjxzDEzdqzTCgv3"
+        },
+        {
+            "nome": "Admin UI 7bb11f83",
+            "email": "admin.7bb11f83@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "5EJy3ETHSC2WZBZT"
+        },
+        {
+            "nome": "Admin Setup c7bcfe0b",
+            "email": "setup.c7bcfe0b@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ndd5DlDvcA9H4Psz"
+        },
+        {
+            "nome": "Admin UI ad95bd9d",
+            "email": "admin.ad95bd9d@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "nxq4Vjf9JI9qXoVi"
+        },
+        {
+            "nome": "Admin UI 902ca03f",
+            "email": "admin.902ca03f@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "YQZYqZk9tDve2AG4"
+        },
+        {
+            "nome": "Admin UI da5b59d2",
+            "email": "admin.da5b59d2@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "IilOcQoJ5xcZmW9v"
+        },
+        {
+            "nome": "Admin UI 619f26b8",
+            "email": "admin.619f26b8@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "oL1FUfuKlKWUXbn4"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano.1797279158864@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "wQRQPf2x0Nvq86Q4"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano.1797279119704@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "tVTpOAObGsDroebh"
+        },
+        {
+            "nome": "Admin Setup c80e995a",
+            "email": "setup.c80e995a@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "6SjzaxJ3mjSP4zUD"
+        },
+        {
+            "nome": "Admin UI bf1b1ffb",
+            "email": "admin.bf1b1ffb@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "yb4rD0AWw6Zg6Rul"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano.1797279047497@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "By0tYp5L6c0Felab"
+        },
+        {
+            "nome": "Admin UI 53242564",
+            "email": "admin.53242564@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "1SyQZ9CyqwYMLTmY"
+        },
+        {
+            "nome": "Admin UI 887a05ea",
+            "email": "admin.887a05ea@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "TLg53d03koEQukgC"
+        },
+        {
+            "nome": "Admin UI d4000296",
+            "email": "admin.d4000296@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "pcDLNj2FDLTFS9gH"
+        },
+        {
+            "nome": "Admin UI a9eb349e",
+            "email": "admin.a9eb349e@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "TrJs4sIurKCSTewF"
+        },
+        {
+            "nome": "Admin UI 00c382a4",
+            "email": "admin.00c382a4@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "bZ9Z52Z8jg5cOdh5"
+        },
+        {
+            "nome": "Admin UI 3658bd81",
+            "email": "admin.3658bd81@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "QHmgNviKZmpK1VQC"
+        },
+        {
+            "nome": "Admin UI ba81fd5e",
+            "email": "admin.ba81fd5e@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "rFepvdc8kV8yHK46"
+        },
+        {
+            "nome": "Admin UI c3e945b0",
+            "email": "admin.c3e945b0@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "xGGZ3NBlGUuXeSOe"
+        },
+        {
+            "nome": "Admin UI c6d5bd0d",
+            "email": "admin.c6d5bd0d@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "A2PXXckKYzueRXpK"
+        },
+        {
+            "nome": "Admin UI 297175dc",
+            "email": "admin.297175dc@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "Xcgmu9vR7OdNWqQ0"
+        },
+        {
+            "nome": "Admin UI 1c251b8c",
+            "email": "admin.1c251b8c@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ge58Du9iVEvFCPDL"
+        },
+        {
+            "nome": "Admin UI 040e9edc",
+            "email": "admin.040e9edc@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "6f5XA5DrSA5fkqhO"
+        },
+        {
+            "nome": "Admin Setup 7bb69dbb",
+            "email": "setup.7bb69dbb@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "5piD6lrwvT5QIzYE"
+        },
+        {
+            "nome": "Admin UI 983a0006",
+            "email": "admin.983a0006@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "UrsKhxcYFHQqyC8U"
+        },
+        {
+            "nome": "Admin UI 2ffde907",
+            "email": "admin.2ffde907@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "UImBjNsaVf0MHS5A"
+        },
+        {
+            "nome": "Admin UI a71ff226",
+            "email": "admin.a71ff226@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "SH4ZQzufPwSfItxt"
+        },
+        {
+            "nome": "Admin UI 69c36365",
+            "email": "admin.69c36365@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "2XmMrdLUaDTEldxr"
+        },
+        {
+            "nome": "Admin UI 49a0c9c0",
+            "email": "admin.49a0c9c0@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "pQxgwbX8TVpsZdxN"
+        },
+        {
+            "nome": "Admin UI 16d6c65e",
+            "email": "admin.16d6c65e@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "pJA6w9iUi5MzDSJI"
+        },
+        {
+            "nome": "Admin UI 8f472faa",
+            "email": "admin.8f472faa@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "w3WUHbXVL94ey6Oq"
+        },
+        {
+            "nome": "Admin UI f9253efa",
+            "email": "admin.f9253efa@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "crMdfCkqHPElWXNC"
+        },
+        {
+            "nome": "Admin UI d1325245",
+            "email": "admin.d1325245@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "8bvYD9dR904JTiCb"
+        },
+        {
+            "nome": "Admin UI 4dc5a56a",
+            "email": "admin.4dc5a56a@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "LFoPSLAXDn8cQFPg"
+        },
+        {
+            "nome": "Admin UI 78bd83d8",
+            "email": "admin.78bd83d8@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "4OUxiSGDWHcIWRug"
+        },
+        {
+            "nome": "Admin UI b916e9c9",
+            "email": "admin.b916e9c9@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "8WsLBnoXEEvppY4U"
+        },
+        {
+            "nome": "Admin UI 1dfdefb8",
+            "email": "admin.1dfdefb8@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "A79Q4CwhOEuOotRp"
+        },
+        {
+            "nome": "Admin UI 4e5d19ee",
+            "email": "admin.4e5d19ee@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "3esCxzyT9sgzdhyq"
+        },
+        {
+            "nome": "Admin UI dee9bca9",
+            "email": "admin.dee9bca9@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "sW0FMEFVfalhb2Gc"
+        },
+        {
+            "nome": "Admin UI c22dae6c",
+            "email": "admin.c22dae6c@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "dDxTApQZv18azt4z"
+        },
+        {
+            "nome": "Admin Setup faf401cb",
+            "email": "setup.faf401cb@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "FHK9sKMlRXCf4xSe"
+        },
+        {
+            "nome": "Admin UI 1ccf99da",
+            "email": "admin.1ccf99da@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "Mvl0T7iwTVutdKix"
+        },
+        {
+            "nome": "Admin UI b2a2bbc1",
+            "email": "admin.b2a2bbc1@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ZhPwokq0TQZ5w4xv"
+        },
+        {
+            "nome": "Admin UI b8642788",
+            "email": "admin.b8642788@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "SkUjBRHTV1zIN80C"
+        },
+        {
+            "nome": "Admin UI 4dd72ab2",
+            "email": "admin.4dd72ab2@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "2ooTjvP65mPxfnXm"
+        },
+        {
+            "nome": "Admin UI 9a604e49",
+            "email": "admin.9a604e49@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "0aqUm6eHqAvAbc1k"
+        },
+        {
+            "nome": "Admin UI 8e4da659",
+            "email": "admin.8e4da659@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "QXkBcIBeFyPwARDX"
+        },
+        {
+            "nome": "Admin UI e26a3b8d",
+            "email": "admin.e26a3b8d@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "DiYj8JXCKGzgR1iT"
+        },
+        {
+            "nome": "Admin UI 385fb38f",
+            "email": "admin.385fb38f@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "5MBsuDJQOmytOIBZ"
+        },
+        {
+            "nome": "Admin UI 282d428b",
+            "email": "admin.282d428b@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "e8wKBmQyZ1ez6SI1"
+        },
+        {
+            "nome": "Admin UI 4718dbc0",
+            "email": "admin.4718dbc0@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "yRdR0ncUdOdO5NYA"
+        },
+        {
+            "nome": "Admin UI 108a301f",
+            "email": "admin.108a301f@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "B688RbfRdpnN6kvQ"
+        },
+        {
+            "nome": "Admin UI 62171449",
+            "email": "admin.62171449@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "pZqYAfhy7PSfIedU"
+        },
+        {
+            "nome": "Admin UI 386960a5",
+            "email": "admin.386960a5@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "680bqglUD94uuhHC"
+        },
+        {
+            "nome": "Admin UI 89fd9f0d",
+            "email": "admin.89fd9f0d@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "8HbTSrxL6KwejgQS"
+        },
+        {
+            "nome": "Admin UI 1db165ba",
+            "email": "admin.1db165ba@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "Fk8ZLHSF1VVspkBv"
+        },
+        {
+            "nome": "Admin UI fffd096d",
+            "email": "admin.fffd096d@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "6P3SH7c71mtX4UnQ"
+        },
+        {
+            "nome": "Admin Setup 26008031",
+            "email": "setup.26008031@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ReK93h0NYDR8bZIi"
+        },
+        {
+            "nome": "Admin UI bf06f841",
+            "email": "admin.bf06f841@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "bRqWue5KdcmFdJm9"
+        },
+        {
+            "nome": "Admin UI 8b2afd16",
+            "email": "admin.8b2afd16@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "BHjWMK9wYeIhLzAD"
+        },
+        {
+            "nome": "Admin UI 322cddb3",
+            "email": "admin.322cddb3@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "PJaoQRWaepQA8oIR"
+        },
+        {
+            "nome": "Admin UI 12ca0060",
+            "email": "admin.12ca0060@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "hspPwPLEIFp6G0s1"
+        },
+        {
+            "nome": "Admin UI e18afeb6",
+            "email": "admin.e18afeb6@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "3qU1kAY2Vun3iEp7"
+        },
+        {
+            "nome": "Admin UI e1b4242f",
+            "email": "admin.e1b4242f@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "KkYWF8Klhtge6j8z"
+        },
+        {
+            "nome": "Admin UI 4355b8dc",
+            "email": "admin.4355b8dc@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "n3BVoa1UJ1Bj3ux7"
+        },
+        {
+            "nome": "Admin UI 0419cd50",
+            "email": "admin.0419cd50@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "dHGMlOa9mjJDlGOb"
+        },
+        {
+            "nome": "Admin UI d317992c",
+            "email": "admin.d317992c@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "v2ewTWJASGpxAzdb"
+        },
+        {
+            "nome": "Admin UI a9823ebd",
+            "email": "admin.a9823ebd@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "ynk6s2vb6fquLJDC"
+        },
+        {
+            "nome": "Admin UI 257f4e4c",
+            "email": "admin.257f4e4c@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "GFkfHIYuTvGPfGi1"
+        },
+        {
+            "nome": "Admin UI 552ecb7f",
+            "email": "admin.552ecb7f@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "xUdAHMnCGamgKs4N"
+        },
+        {
+            "nome": "Admin UI efd1b496",
+            "email": "admin.efd1b496@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "o4fhbBP4qR7htNYj"
+        },
+        {
+            "nome": "Admin UI 78542352",
+            "email": "admin.78542352@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "m6W5jm95u5hxxmJB"
+        },
+        {
+            "nome": "Admin UI 9fab3180",
+            "email": "admin.9fab3180@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "85zQHeMSut5aoA1B"
+        },
+        {
+            "nome": "Admin UI 45fa5133",
+            "email": "admin.45fa5133@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "OQLnxBGfl7dkN3wN"
+        },
+        {
+            "nome": "Admin UI 825067b1",
+            "email": "admin.825067b1@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "AakqfUxc2sQzc4Ix"
+        },
+        {
+            "nome": "Admin UI ac1410b6",
+            "email": "admin.ac1410b6@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "1T1ZTi6FRo3SlVnM"
+        },
+        {
+            "nome": "Admin UI 4bbbac94",
+            "email": "admin.4bbbac94@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "c4BHBlapLwnoW7RH"
+        },
+        {
+            "nome": "Admin UI d3b13058",
+            "email": "admin.d3b13058@example.com",
+            "password": "Password123!",
+            "administrador": "true",
+            "_id": "I0NHB8AMV5Lv2R6x"
+        },
+        {
+            "nome": "Usuario QA dc60ac36",
+            "email": "qa_804350b4@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "qHw4RXj9EfcdrR7b"
+        },
+        {
+            "nome": "Usuario QA 729e56eb",
+            "email": "qa_08b51965@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "Tb5ZoT2RgZ4fQPdh"
+        },
+        {
+            "nome": "Usuario QA 28704bff",
+            "email": "qa_4d79331b@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "d9FaJu3k02sfssGh"
+        },
+        {
+            "nome": "Usuario QA da10eac5",
+            "email": "qa_4a6c7468@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "gwduE9Or3D2aNCDQ"
+        },
+        {
+            "nome": "Usuario QA 08e05e1a",
+            "email": "qa_890e5e5c@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "0IOZ4DX7hXHRpcWB"
+        },
+        {
+            "nome": "Usuario QA ab9578cd",
+            "email": "qa_e51a9fa0@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "wlMatfn5f4ASf2oX"
+        },
+        {
+            "nome": "Nombre Actualizado",
+            "email": "qa_fc0f02a2@test.com",
+            "password": "nuevaPwd456",
+            "administrador": "false",
+            "_id": "Lvg74dCsDfS9eYpg"
+        },
+        {
+            "nome": "Usuario QA d7eda624",
+            "email": "qa_2cff02f8@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "iTft7EkVLeZkL1RN"
+        },
+        {
+            "nome": "Usuario QA a7ab281c",
+            "email": "qa_ffb2524a@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "hoXYWqqhhBAx5Fpu"
+        },
+        {
+            "nome": "Usuario QA b6947bfd",
+            "email": "qa_426108b8@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "BUJ2pYH1EUlwSzfg"
+        },
+        {
+            "nome": "Usuario QA 97214b53",
+            "email": "qa_667ae7ef@test.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "j5r5YdvnUAo9xTY9"
+        },
+        {
+            "nome": "QA Teste 20261214162610",
+            "email": "qa.serverest.20261214162610@example.com",
+            "password": "QATeste20261214!",
+            "administrador": "false",
+            "_id": "dZu8B83ZKVI7XD4X"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano.1797275790754@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "DmIYpfjWZzDTpxwX"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano1@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "Pgx2DtKihqTNYMV1"
+        },
+        {
+            "nome": "Comprador QA Enio",
+            "email": "qa_kaio_1797274479206_9797@qatest.com",
+            "password": "teste",
+            "administrador": "false",
+            "_id": "UQybKISq8BBGvxp8"
+        },
+        {
+            "nome": "Admin Carrinho QA",
+            "email": "qa_kaio_1797274478769_1488@qatest.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "9fAMRC9G5CDxzRoS"
+        },
+        {
+            "nome": "Usuário Playwright",
+            "email": "playwright_1797271270286@mail.com",
+            "password": "123456",
+            "administrador": "true",
+            "_id": "RQDMc12eLSlqGTEd"
+        },
+        {
+            "nome": "Usuário Playwright",
+            "email": "playwright_1797271268054@mail.com",
+            "password": "123456",
+            "administrador": "true",
+            "_id": "Wut12PNB03exv5Jo"
+        },
+        {
+            "nome": "Usuário Playwright",
+            "email": "playwright_1797271266602@mail.com",
+            "password": "123456",
+            "administrador": "true",
+            "_id": "0lf9XvIka4mR1DAe"
+        },
+        {
+            "nome": "user",
+            "email": "chelsie.dibbert@hotmail.com",
+            "password": "123",
+            "administrador": "false",
+            "_id": "QceHPgFMKWwOuDsX"
+        },
+        {
+            "nome": "admin",
+            "email": "wilford.homenick@gmail.com",
+            "password": "123",
+            "administrador": "true",
+            "_id": "B4XGExCBSgeqnFUd"
+        },
+        {
+            "nome": "user3",
+            "email": "user3@gmail.com",
+            "password": "123",
+            "administrador": "false",
+            "_id": "MzfC297GZOiwAXOr"
+        },
+        {
+            "nome": "user",
+            "email": "tyesha.ernser@gmail.com",
+            "password": "123",
+            "administrador": "false",
+            "_id": "sDRfSG6gDUbB0FFu"
+        },
+        {
+            "nome": "admin",
+            "email": "jennine.hane@gmail.com",
+            "password": "123",
+            "administrador": "true",
+            "_id": "6zFtOz0tdYjWQcli"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "XQjdm3X6mTCeUpgw"
+        },
+        {
+            "nome": "Filipe",
+            "email": "filipedaniel.sousa@gmail.com",
+            "password": "12345",
+            "administrador": "true",
+            "_id": "ngibeNA4Iaa4kXBg"
+        },
+        {
+            "nome": "user",
+            "email": "toney.gibson@gmail.com",
+            "password": "123",
+            "administrador": "false",
+            "_id": "w50ES8wvj0BoEhge"
+        },
+        {
+            "nome": "admin",
+            "email": "clyde.herzog@gmail.com",
+            "password": "123",
+            "administrador": "true",
+            "_id": "a6u6zncTZNeFdJFL"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
