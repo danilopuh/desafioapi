@@ -1,0 +1,82 @@
+{
+    "quantidade": 11,
+    "usuarios": [
+        {
+            "nome": "Ana Pedroso",
+            "email": "karla.lessa@bol.com.br",
+            "password": "4q1kyhkoa",
+            "administrador": "false",
+            "_id": "wpffGuBGmcLFo9xG"
+        },
+        {
+            "nome": "João Vitor Coutinho",
+            "email": "isabelly.martim@bol.com.br",
+            "password": "gklem5de4m6v",
+            "administrador": "false",
+            "_id": "64ILIDAGtZfgfZlD"
+        },
+        {
+            "nome": "Agatha Ornelas",
+            "email": "guilherme.meira@bol.com.br",
+            "password": "7lfy7i0wux52e2wop9",
+            "administrador": "false",
+            "_id": "yKCErwkGLxF1P8rL"
+        },
+        {
+            "nome": "Laís Peixoto",
+            "email": "janaina.peres@gmail.com",
+            "password": "0rkp6mh7",
+            "administrador": "false",
+            "_id": "IlYHs4OaXYVXuZqp"
+        },
+        {
+            "nome": "Lucas Ouriques",
+            "email": "lais.vieira@hotmail.com",
+            "password": "fu9rsagp",
+            "administrador": "false",
+            "_id": "Ew5gOrpwEoKCZWxF"
+        },
+        {
+            "nome": "Maria Isis Banheira",
+            "email": "juliana.marques@bol.com.br",
+            "password": "fn1arfm7bcywo",
+            "administrador": "false",
+            "_id": "tuallwtgKfVpTLE5"
+        },
+        {
+            "nome": "Camila",
+            "email": "camila.qa@teste.com",
+            "password": "020310",
+            "administrador": "false",
+            "_id": "zgdJav5NU0JjTJ04"
+        },
+        {
+            "nome": "Usuario QA",
+            "email": "qa_b43cf7cb-14fc-46e6-8635-0b7e320cfc5d@test.com",
+            "password": "Prueba123",
+            "administrador": "true",
+            "_id": "fxL1Uolwt1lwhVH7"
+        },
+        {
+            "nome": "Usuario QA",
+            "email": "qa_ae1fe83e-68aa-462a-8ecf-ddaa345b7ab5@test.com",
+            "password": "Prueba123",
+            "administrador": "true",
+            "_id": "brRDLixbOjbc7lPQ"
+        },
+        {
+            "nome": "leonardo",
+            "email": "leon@gmail.com",
+            "password": "123",
+            "administrador": "false",
+            "_id": "mdmkwCHQkSBPYkuD"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
