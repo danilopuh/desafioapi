@@ -1,0 +1,33 @@
+{
+    "quantidade": 4,
+    "usuarios": [
+        {
+            "nome": "Luiz Felipe Lima Neto",
+            "email": "mariaisis.paiva@hotmail.com",
+            "password": "n4k0i4k2jeh5",
+            "administrador": "false",
+            "_id": "9RmSLAcC4Fjt5r2g"
+        },
+        {
+            "nome": "Sherry Leon",
+            "email": "pdonaldson@example.com",
+            "password": "admin",
+            "administrador": "true",
+            "_id": "367GvacVrJ2XKyDi"
+        },
+        {
+            "nome": "Rufus",
+            "email": "vanessa.beer@gmail.com",
+            "password": "ed2guzb9x",
+            "administrador": "true",
+            "_id": "v3nHEMryTIWOKGFl"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
