@@ -1,0 +1,103 @@
+{
+    "quantidade": 14,
+    "usuarios": [
+        {
+            "nome": "João Gabriel Beltrão",
+            "email": "caio.henriques@yahoo.com",
+            "password": "13zai10hwjag",
+            "administrador": "false",
+            "_id": "hOX1vv1bxK3QmfGG"
+        },
+        {
+            "nome": "Antonia Ramalho",
+            "email": "isabel.doprado@hotmail.com",
+            "password": "s5ps5x3l73p",
+            "administrador": "false",
+            "_id": "MmNPsefUuy3XQT1d"
+        },
+        {
+            "nome": "Noah Vidal",
+            "email": "manuela.sais@yahoo.com",
+            "password": "nu4klcra59977p",
+            "administrador": "false",
+            "_id": "OcKvdnATtHjhYbBG"
+        },
+        {
+            "nome": "Sra. Deneval Freitas",
+            "email": "amanda.chaves@gmail.com",
+            "password": "4zbc0ju1gp2278w7cv",
+            "administrador": "false",
+            "_id": "C1CJP1H7xbFQeHj9"
+        },
+        {
+            "nome": "Dr. Dalila Camacho",
+            "email": "joaogabriel.cruz@live.com",
+            "password": "z2zbdpqr2ktd8mya6ws",
+            "administrador": "false",
+            "_id": "rpPHDw6t6j21PPD9"
+        },
+        {
+            "nome": "QA Usuario 1798594777775-5468",
+            "email": "qa.usuario.1798594777775-5468@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "TPdWzCorxGoj0kTZ"
+        },
+        {
+            "nome": "QA Usuario 1798594776668-1252",
+            "email": "qa.usuario.1798594776668-1252@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "AWTMGK9Ngra7wPNO"
+        },
+        {
+            "nome": "QA Usuario 1798594775414-1932",
+            "email": "qa.usuario.1798594775414-1932@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "nsQppCOhroVWZKcb"
+        },
+        {
+            "nome": "QA User 1798594705460",
+            "email": "qa.user.1798594705460@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "TJPPGbWTOCUe8bAV"
+        },
+        {
+            "nome": "QA User 1798594697645",
+            "email": "qa.user.1798594697645@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "hmaLoug97D9dYy3d"
+        },
+        {
+            "nome": "QA User 1798594693061",
+            "email": "qa.user.1798594693061@mail.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "KAmOX2jeiGizXSHh"
+        },
+        {
+            "nome": "QA User 1798594688566",
+            "email": "qa.user.1798594688566@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "WjhsUBftvmAM13ij"
+        },
+        {
+            "nome": "Admin QA",
+            "email": "admin@qa.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "ag8mU3XLWvWV1POs"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
