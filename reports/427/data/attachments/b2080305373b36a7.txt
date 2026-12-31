@@ -1,0 +1,26 @@
+{
+    "quantidade": 3,
+    "usuarios": [
+        {
+            "nome": "Gabriela Saraiva",
+            "email": "mariavitoria.oliveira@hotmail.com",
+            "password": "mchl9ufs98bzusuntf",
+            "administrador": "false",
+            "_id": "AdmAQurExqp8flse"
+        },
+        {
+            "nome": "Heitor Nunes",
+            "email": "silas.alvares@yahoo.com",
+            "password": "7auj0v53ivr5jzdaqv",
+            "administrador": "false",
+            "_id": "En7UgeR9Gnez97CN"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}

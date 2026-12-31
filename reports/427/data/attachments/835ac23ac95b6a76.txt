@@ -1,0 +1,33 @@
+{
+    "quantidade": 4,
+    "usuarios": [
+        {
+            "nome": "Ana Clara Cachoeira",
+            "email": "melissa.porteira@hotmail.com",
+            "password": "1cdd3s8t20knab56h36",
+            "administrador": "false",
+            "_id": "4rDFx0YyVQEmBrfm"
+        },
+        {
+            "nome": "Agatha Macieira Filho",
+            "email": "agatha.saraiva@gmail.com",
+            "password": "we2xhnuvc98g",
+            "administrador": "false",
+            "_id": "p1VED7Y2sTi7PPXY"
+        },
+        {
+            "nome": "Heitor Nunes",
+            "email": "silas.alvares@yahoo.com",
+            "password": "7auj0v53ivr5jzdaqv",
+            "administrador": "false",
+            "_id": "En7UgeR9Gnez97CN"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
