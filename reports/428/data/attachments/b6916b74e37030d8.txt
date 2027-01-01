@@ -1,0 +1,26 @@
+{
+    "quantidade": 3,
+    "usuarios": [
+        {
+            "nome": "Matheus Pereira Neto",
+            "email": "marcos.veloso@live.com",
+            "password": "5omzezjzm55njr1f",
+            "administrador": "false",
+            "_id": "zn6QXZnvKyihU82r"
+        },
+        {
+            "nome": "Brooks",
+            "email": "roxann.wolff@gmail.com",
+            "password": "v5a8vzqg8rxc6v1",
+            "administrador": "true",
+            "_id": "0jse0zM8awE1jBmY"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}

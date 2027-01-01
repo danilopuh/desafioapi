@@ -1,0 +1,61 @@
+{
+    "quantidade": 8,
+    "usuarios": [
+        {
+            "nome": "Valentina da Madureira",
+            "email": "pietra.matoso@gmail.com",
+            "password": "2uduwe0t87h",
+            "administrador": "false",
+            "_id": "yQvXPytwi8MSNbF3"
+        },
+        {
+            "nome": "Maria Alice Pires",
+            "email": "washington.dorneles@gmail.com",
+            "password": "gpnufh5i0ipv",
+            "administrador": "false",
+            "_id": "Ptk7aT3NBrhtAH9R"
+        },
+        {
+            "nome": "Deneval Carneiro",
+            "email": "hugo.soeira@live.com",
+            "password": "fz5d1a1xnn9cr1g2",
+            "administrador": "false",
+            "_id": "WVi5dHaJ7012SaUe"
+        },
+        {
+            "nome": "Antonia Cavalcanti",
+            "email": "felipe.soares@live.com",
+            "password": "6bjczm80c3c",
+            "administrador": "false",
+            "_id": "nrjVbhrpX3Fzh94o"
+        },
+        {
+            "nome": "João Dorneles",
+            "email": "eduarda.ramalho@hotmail.com",
+            "password": "mi9qjsh1",
+            "administrador": "false",
+            "_id": "H8zIqafIbPI98PG1"
+        },
+        {
+            "nome": "Heitor Sales Filho",
+            "email": "fabricio.velasques@hotmail.com",
+            "password": "2ifmndsrlu",
+            "administrador": "false",
+            "_id": "lt0vnwN2uW0rjxp1"
+        },
+        {
+            "nome": "Brooks",
+            "email": "roxann.wolff@gmail.com",
+            "password": "v5a8vzqg8rxc6v1",
+            "administrador": "true",
+            "_id": "0jse0zM8awE1jBmY"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
