@@ -1,0 +1,33 @@
+{
+    "quantidade": 4,
+    "usuarios": [
+        {
+            "nome": "Vitor Pedroso",
+            "email": "luizhenrique.hermingues@bol.com.br",
+            "password": "vwdzf3jz1nlxdo29o",
+            "administrador": "false",
+            "_id": "7LyqhaFfdNm0TQGe"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "vkK3vkQsSD8Zl1nV"
+        },
+        {
+            "nome": "Neely",
+            "email": "deane.reynolds@hotmail.com",
+            "password": "ybo2yida",
+            "administrador": "true",
+            "_id": "NNUf6Bn5o3xpYGh9"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}

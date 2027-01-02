@@ -1,0 +1,61 @@
+{
+    "quantidade": 8,
+    "usuarios": [
+        {
+            "nome": "Joaquim de Assunção",
+            "email": "melissa.soeira@hotmail.com",
+            "password": "nyvjlhieydanj",
+            "administrador": "false",
+            "_id": "ESWqlPKPnxHTZuIS"
+        },
+        {
+            "nome": "Vitor Sais",
+            "email": "fernando.vasques@hotmail.com",
+            "password": "btdmftvpslwalsg4byi",
+            "administrador": "false",
+            "_id": "GDXpJ104wRXcuzjC"
+        },
+        {
+            "nome": "Sra. Gabrielly Oliveira",
+            "email": "andre.vidal@bol.com.br",
+            "password": "dz9c9nu9j76bob180nb",
+            "administrador": "false",
+            "_id": "J5Avov8Ut6HqdMF5"
+        },
+        {
+            "nome": "Sophia Ximenes",
+            "email": "bryan.ramalho@live.com",
+            "password": "f5cwaf22pou767uc",
+            "administrador": "false",
+            "_id": "QfYvEYZpXMIxobRk"
+        },
+        {
+            "nome": "Morgana Arriaga",
+            "email": "julio.pedroso@bol.com.br",
+            "password": "z8up7of97x",
+            "administrador": "false",
+            "_id": "edKb5ZAWSt25qRbu"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "vkK3vkQsSD8Zl1nV"
+        },
+        {
+            "nome": "Neely",
+            "email": "deane.reynolds@hotmail.com",
+            "password": "ybo2yida",
+            "administrador": "true",
+            "_id": "NNUf6Bn5o3xpYGh9"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}

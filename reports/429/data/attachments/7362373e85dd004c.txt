@@ -1,0 +1,40 @@
+{
+    "quantidade": 5,
+    "usuarios": [
+        {
+            "nome": "Gabriela Gomide",
+            "email": "mariana.monteiro@yahoo.com",
+            "password": "fy32we1ktweu1",
+            "administrador": "false",
+            "_id": "SzFq5GkRdiqgw9ew"
+        },
+        {
+            "nome": "Morgana Arriaga",
+            "email": "julio.pedroso@bol.com.br",
+            "password": "z8up7of97x",
+            "administrador": "false",
+            "_id": "edKb5ZAWSt25qRbu"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "beltrano@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "vkK3vkQsSD8Zl1nV"
+        },
+        {
+            "nome": "Neely",
+            "email": "deane.reynolds@hotmail.com",
+            "password": "ybo2yida",
+            "administrador": "true",
+            "_id": "NNUf6Bn5o3xpYGh9"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
